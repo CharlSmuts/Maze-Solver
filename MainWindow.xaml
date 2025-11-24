@@ -5,8 +5,19 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Maze_Solver"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Maze" Height="800" Width="1000">
     <Grid>
-        
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="39*"/>
+            <ColumnDefinition Width="761*"/>
+        </Grid.ColumnDefinitions>
+        <Button x:Name="btnGenerate" Content="Generate Maze" HorizontalAlignment="Left" Margin="21,312,0,0" VerticalAlignment="Top" Width="139" Height="36" Click="btnGenerate_Click" Grid.ColumnSpan="2"/>
+        <TextBox x:Name="txtRows" HorizontalAlignment="Left" Margin="21,46,0,0" TextWrapping="Wrap" Text="5" VerticalAlignment="Top" Width="139" PreviewTextInput="txtRows_PreviewTextInput" Grid.ColumnSpan="2"/>
+        <TextBox x:Name="txtColumns" HorizontalAlignment="Left" Margin="21,88,0,0" TextWrapping="Wrap" Text="5" VerticalAlignment="Top" Width="139" PreviewTextInput="txtColumns_PreviewTextInput" Grid.ColumnSpan="2"/>
+        <Label Content="Enter Ammount of Rows" HorizontalAlignment="Left" Margin="21,23,0,0" VerticalAlignment="Top" Width="139" FontSize="10" Grid.ColumnSpan="2"/>
+        <Label Content="Enter Ammount of Columns" HorizontalAlignment="Left" Margin="21,65,0,0" VerticalAlignment="Top" FontSize="10" Grid.ColumnSpan="2"/>
+        <Canvas x:Name="MazeCanvas" Margin="126,46,109,31" Grid.Column="1"/>
+        <Button x:Name="btnSolve" Content="Solve Maze" HorizontalAlignment="Left" Margin="21,367,0,0" VerticalAlignment="Top" Width="139" Height="36" IsEnabled="False" Grid.ColumnSpan="2" Click="btnSolve_Click"/>
+
     </Grid>
 </Window>
