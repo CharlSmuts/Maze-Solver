@@ -33,14 +33,11 @@ namespace Maze_Solver.Renderer
                     Brush fillColor;
                     switch (maze[i, j])
                     {
-                        case 1:
-                            fillColor = Brushes.Black;
-                            break;
                         case 0:
                             fillColor = Brushes.White;
                             break;
-                        case 2: // Path
-                            fillColor = Brushes.Yellow;
+                        case 1:
+                            fillColor = Brushes.Black;
                             break;
                         case 3:
                             fillColor = Brushes.Cyan;

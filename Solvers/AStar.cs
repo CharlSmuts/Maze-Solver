@@ -34,17 +34,6 @@ namespace Maze_Solver.Controllers
                 return result;
             }
 
-            public override bool Equals(object obj)
-            {
-                if (obj is Node node)
-                    return Row == node.Row && Col == node.Col;
-                return false;
-            }
-
-            public override int GetHashCode()
-            {
-                return Row * 10000 + Col;
-            }
         }
 
         public static List<(int, int)> FindPath(int[,] grid)

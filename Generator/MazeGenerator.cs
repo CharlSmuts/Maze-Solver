@@ -16,7 +16,6 @@ namespace Maze_Solver.Generator
         private int rows;
         private int cols;
         private Random random;
-        private DispatcherTimer timer;
 
         public MazeGenerator(int Rows, int Cols)
         {
@@ -30,7 +29,7 @@ namespace Maze_Solver.Generator
 
         public int[,] GenerateMaze()
         {
-
+            //everything to walls
             for (int i = 0; i < rows; i++)
             {
                 for (int j = 0; j < cols; j++)
@@ -40,6 +39,7 @@ namespace Maze_Solver.Generator
             }
 
             CreatePath(1, 1);
+
             //start
             finalMaze[0, 0] = 3;
             if (random.Next(2) == 0)
