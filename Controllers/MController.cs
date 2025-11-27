@@ -36,7 +36,7 @@ namespace Maze_Solver.Controllers
 
        
         
-        public async Task SolveMazeAnimated(int delayMs = 30)
+        public async Task SolveMazeAnimated(int delayMs = 50)
         {
             if (currentMaze == null)
             {
@@ -52,10 +52,5 @@ namespace Maze_Solver.Controllers
             await solver.SolveAndDrawAnimated(delayMs);
         }
 
-   
-        public int[,] GetMaze()
-        {
-            return currentMaze;
-        }
     }
 }

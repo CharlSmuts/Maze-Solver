@@ -105,10 +105,6 @@ namespace Maze_Solver.Generator
             }
         }
 
-        public int[,] getMaze()
-        {
-            return finalMaze;
-        }
     }
 
 }
