@@ -47,7 +47,7 @@ namespace Maze_Solver
             int row = int.Parse(txtRows.Text);
             int col = int.Parse(txtColumns.Text);
 
-            if (row % 2 == 0) // generator doesnt do even numbers
+            if (row % 2 == 0) // generator doesnt work with even numbers so check if even and if is then add 1
             {
                 row++;
             }
@@ -58,7 +58,7 @@ namespace Maze_Solver
 
             controller = new MController(MazeCanvas, row, col);
             controller.GenerateR();
-
+            //RunMaze(row, col);        //Function mentioned in project PDF
             btnSolve.IsEnabled = true;
 
         }
@@ -67,6 +67,23 @@ namespace Maze_Solver
         {
             await controller.SolveMazeAnimated(10);
 
+        }
+
+        private async void RunMaze(int Rows, int Columns) //function in pdf doc, not currently used but works
+        {
+            if (Rows % 2 == 0) 
+            {
+                Rows++;
+            }
+            if (Columns % 2 == 0)
+            {
+                Columns++;
+            }
+
+            controller = new MController(MazeCanvas, Rows, Columns);
+            controller.GenerateR();
+
+            await controller.SolveMazeAnimated(10);
         }
     }
 }
